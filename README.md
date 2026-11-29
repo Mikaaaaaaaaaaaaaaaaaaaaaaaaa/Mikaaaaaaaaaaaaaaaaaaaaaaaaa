@@ -101,11 +101,11 @@ En este camino, encuentro gran inspiración en el legado de figuras como Alan Tu
 > Aplicación web de comercio electrónico con catálogo de productos y gestión de carrito de compras.<br>
 > **Stack:** `Angular` `Node.js` `TypeScript` `HTML` `CSS` `Tailwind CSS`
 
-> ###  [RuteaYa](https://github.com/Mikaaaaaaaaaaaaaaaaaaaaaaaaa/rutea-ya) 🗺️
+> ###  [Rutea Ya](https://github.com/Mikaaaaaaaaaaaaaaaaaaaaaaaaa/rutea-ya) 🗺️
 > Plataforma de logística colaborativa que sugiere a los conductores envíos compatibles con sus viajes habituales.<br>
 > **Stack:** `C#` `.NET 10` `ASP.NET Core MVC` `Entity Framework Core` `SQL Server` `xUnit`
 
-> ###  [ChatbotTienda](https://github.com/Mikaaaaaaaaaaaaaaaaaaaaaaaaa/chatbot-tienda) 🤖
+> ###  [Chatbot Tienda](https://github.com/Mikaaaaaaaaaaaaaaaaaaaaaaaaa/chatbot-tienda) 🤖
 > Chatbot de atención al cliente con IA local que clasifica intenciones, deriva a un agente humano y ofrece un panel de métricas.<br>
 > **Stack:** `C#` `.NET 10` `ASP.NET Core MVC` `Entity Framework Core` `SQL Server` `Ollama` `Llama 3.2`
 
