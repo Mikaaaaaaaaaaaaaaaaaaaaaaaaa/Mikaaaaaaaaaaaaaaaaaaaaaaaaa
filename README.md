@@ -1,16 +1,25 @@
 <h1 align="center">Micael Tobias Sanchez</h1>
+<p align="center">
+  <a href="https://www.linkedin.com/in/micaelsanchez10/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  
+  <a href="mailto:micaelsanchez10@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white" alt="Gmail">
+  </a>
+  
+  <a href="https://github.com/Mikaaaaaaaaaaaaaaaaaaaaaaaaa" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-000000?style=flat&logo=github&logoColor=white" alt="GitHub">
+  </a>
+</p>
 
-## 🌟 SOBRE MÍ:
+## 🌟 SOBRE MÍ: 
 
-<h3 align="left">Estudiante de la tecnicatura en desarrollo web.</h3>
+Estudiante de desarrollo web, interesado en el desarrollo de software, la tecnología y el aprendizaje continuo.
 
-Holaaa, soy **Micael**, estudiante de desarrollo web, interesado en el desarrollo de software y el aprendizaje continuo.
+Me interesan especialmente el desarrollo de aplicaciones web, el diseño web y la informática retro.
 
-Me interesa especialmente el desarrollo de aplicaciones web, el diseño de interfaces y la informática retro.
-
-Disfruto dedicando gran parte de mi tiempo a aprender nuevas tecnologías, construir proyectos personales y realizar ejercicios prácticos que me permitan potenciar mis conocimientos y fortalecer mis habilidades técnicas.
-
-En este camino, encuentro gran inspiración en el legado de figuras como Alan Turing, Albert Einstein, Steve Jobs, Elon Musk y Jeff Bezos. Guiado por esa misma curiosidad, me motiva resolver problemas lógicos, afrontar nuevos desafíos y continuar creciendo tanto a nivel personal como profesional, con el objetivo de consolidar mi carrera en la industria tecnológica.
+Disfruto dedicar gran parte de mi tiempo a explorar nuevas tecnologías, desarrollar proyectos personales y realizar ejercicios prácticos que me permitan ampliar mis conocimientos y fortalecer mis habilidades técnicas.
 
 ## 
 <br>
@@ -99,7 +108,7 @@ En este camino, encuentro gran inspiración en el legado de figuras como Alan Tu
 
 > ###  [TechStore](https://github.com/Mikaaaaaaaaaaaaaaaaaaaaaaaaa/tw2-grupo4) 🛒
 > Aplicación web de comercio electrónico con catálogo de productos y gestión de carrito de compras.<br>
-> **Stack:** `Angular` `Node.js` `TypeScript` `HTML` `CSS` `Tailwind CSS`
+> **Stack:** `Angular` `Node.js` `TypeScript` `HTML` `CSS` `Tailwind CSS` `Express` `Prisma` `SQL Server`
 
 > ###  [RuteaYa](https://github.com/Mikaaaaaaaaaaaaaaaaaaaaaaaaa/rutea-ya) 🗺️
 > Plataforma de logística colaborativa que sugiere a los conductores envíos compatibles con sus viajes habituales.<br>
@@ -132,26 +141,6 @@ En este camino, encuentro gran inspiración en el legado de figuras como Alan Tu
 ## 
 <br>
 
-## 📬 CONTACTO:
-<br>
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/micaelsanchez10/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  
-  <a href="mailto:micaelsanchez10@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white" alt="Gmail">
-  </a>
-  
-  <a href="https://github.com/Mikaaaaaaaaaaaaaaaaaaaaaaaaa" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub">
-  </a>
-</p>
-
-## 
-<br>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Mikaaaaaaaaaaaaaaaaaaaaaaaaa&label=VISITAS:&color=FFD700&style=flat" alt="Contador de visitas" />
+  <img src="https://komarev.com/ghpvc/?username=Mikaaaaaaaaaaaaaaaaaaaaaaaaa&label=VISITAS:&color=000000&style=flat" alt="Contador de visitas" />
 </p>
