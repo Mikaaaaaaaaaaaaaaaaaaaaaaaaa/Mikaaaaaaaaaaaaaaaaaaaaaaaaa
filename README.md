@@ -20,9 +20,9 @@
 
 Estudiante avanzado de la Tecnicatura en Desarrollo Web en la UNLaM, con profundo interés en la programación, el diseño de interfaces y la informática retro.
 
-Dedico gran parte de mi tiempo a realizar ejercicios prácticos y proyectos personales para aplicar y ampliar lo aprendido y mejorar mis habilidades técnicas.
+Dedico gran parte de mi tiempo a realizar ejercicios prácticos y proyectos personales, donde aplico lo aprendido para mejorar mis habilidades técnicas.
 
-Me gustaría sumarme a un equipo de desarrollo donde pueda aportar y crecer profesionalmente.
+Me gustaría sumarme a un equipo de desarrollo en el que pueda aportar mis conocimientos y crecer profesionalmente.
 
 ## 
 <br>
