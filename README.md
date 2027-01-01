@@ -1,4 +1,6 @@
-<h1 align="center">Micael Tobias Sanchez</h1>
+<p align="center">
+  <img src="assets/banner-github.jpg" alt="banner-personal" width="100%">
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/micaelsanchez10/" target="_blank">
