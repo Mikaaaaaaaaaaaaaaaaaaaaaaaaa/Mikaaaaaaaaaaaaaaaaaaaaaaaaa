@@ -18,11 +18,11 @@
 
 ## 🌟 SOBRE MÍ: 
 
-Estudiante avanzado de la Tecnicatura en Desarrollo Web en la UNLaM, con profundo interés en la programación, el diseño de interfaces y la informática retro.
+Estudiante avanzado de la Tecnicatura en Desarrollo Web en la UNLaM (18/20 materias aprobadas). Mis principales áreas de interés son la programación de bajo y alto nivel, el diseño de interfaces y la informática retro.
 
-Dedico gran parte de mi tiempo a realizar ejercicios prácticos y proyectos personales, donde aplico lo aprendido para mejorar mis habilidades técnicas.
+Destino buena parte de mi tiempo a la práctica y al desarrollo de proyectos personales, con el objetivo de afianzar los conocimientos que voy adquiriendo y perfeccionar mis habilidades técnicas.
 
-Me gustaría sumarme a un equipo de desarrollo en el que pueda aportar mis conocimientos y crecer profesionalmente.
+Aspiro a integrarme a un equipo de desarrollo en el que pueda contribuir con mi formación y continuar creciendo profesionalmente.
 
 ## 
 <br>
